@@ -1,0 +1,118 @@
+*{
+    margin: 0;
+}
+body{
+    background: url(Screenshot\ 2025-06-26\ 093250.png) no-repeat;
+    background-size: cover;
+    height: 100vh;
+}
+.nav{
+    padding-top: 1rem;
+    width: 100%;
+    background-color: rgba(0,0, 0, 0);
+}
+ul{
+    text-align: center;
+    
+}
+ul li{
+    text-decoration: none;
+    display: inline-block;
+    border: 2px solid rgb(97, 87, 107);
+    border-radius: 35px;
+    margin-left: 3px;
+    margin-right: 3px;
+}
+ul li a{
+    display: block;
+    font-family:'Raleway', sans-serif;
+    text-decoration: none;
+    text-transform: uppercase;
+    color: rgb(205, 211, 81);
+    padding: 1rem;
+    font-weight: 300;
+    font-size: 0.9rem;
+    transition: all ease 0.5s;
+}
+ul li a:hover{
+    border-radius: 500px;
+    background-color: #183235;
+}
+#btn1,#btn2{
+    
+    outline: none;
+    cursor: pointer;
+    font-size: 14px;
+   margin-left: 10px;
+    border-radius: 500px;
+    transition-property: background-color,border-color,color,box-shadow,filter;
+    transition-duration: .3s;
+    border: 1px solid transparent;
+    letter-spacing: 2px;
+    min-width: 160px;
+    text-transform: uppercase;
+    white-space: normal;
+    font-weight: 700;
+    text-align: center;
+    padding: 16px 14px 18px;
+    color: #616467;
+    box-shadow: inset 0 0 0 2px #616467;
+    background-color: transparent;
+    height: 48px; 
+    
+                
+}
+#btn1{
+    color: #fff;
+        background-color: #616467;
+}
+#btn1:hover{
+    color: #616467;
+    box-shadow: inset 0 0 0 2px #616467;
+    background-color: transparent;
+    height: 48px;
+        
+    }
+#btn2:hover{
+        color: #fff;
+        background-color: #616467;
+    }
+
+.main{
+    width: 100%;
+    display: flex;
+    height: 50%;
+}
+#btns, #para {
+      width: 50%;
+      
+    }
+#para {
+    margin-top: 100px;
+    padding-top: 2rem;
+    color: #efe412;
+}
+
+#btns {
+      
+    display: flex;
+    justify-content: center;
+    align-items: end;
+}
+#txt {
+    opacity: 0;
+    animation: fadeIn 1.5s ease-in forwards;
+    color:  #fef65f;
+    padding-left: 8rem;
+    font-family:'Courier New', Courier, monospace;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 2rem;
+
+}
+@keyframes fadeIn {
+  to {
+    opacity: 1;
+  }
+}
+
